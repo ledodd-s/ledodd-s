@@ -2,9 +2,9 @@
 
 J'apprends, je construis, et je documente ce que je fabrique.
 
-- 🔥 **9 jours** de commit d'affilée (record : 700 jours) — série démarrée le 2026-12-03
+- 🔥 **10 jours** de commit d'affilée (record : 700 jours) — série démarrée le 2026-12-03
 - 📦 **1** repos publics · ⭐ **0** stars gagnées · 👥 **0** followers
-- ⏱ **21 jours** avant 2027
+- ⏱ **20 jours** avant 2027
 
 ### Derniers projets
 
@@ -12,6 +12,6 @@ _Ajoute tes projets dans README.template.md._
 
 ---
 
-Dernière mise à jour : **Fri, 11 Dec 2026** · run n°709
+Dernière mise à jour : **Sat, 12 Dec 2026** · run n°710
 
-🤖 Ce README est régénéré chaque jour avec sunshine, par mon workflow ❤️
+🤖 Ce README est régénéré chaque jour avec coffee, par mon workflow ❤️
